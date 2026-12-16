@@ -83,7 +83,7 @@ jobs:
 
   ios_build:
     name: iOS Build
-    runs-on: macos-15
+    runs-on: macarm-xcode-27
     needs: lint_and_typecheck
     env:
       SIMULATOR_NAME: "iPhone 16"
